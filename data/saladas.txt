@@ -1,0 +1,19 @@
+Receita: Salada de alface e tomate
+Ingredientes: alface, tomate, cebola, azeite, sal, vinagre.
+Modo de preparo: Lave e pique os ingredientes, misture em uma tigela e tempere com azeite, sal e vinagre.
+
+Receita: Salada de batata
+Ingredientes: batata cozida, cenoura, ervilha, maionese, sal.
+Modo de preparo: Cozinhe a batata e a cenoura, misture com ervilha, tempere com sal e finalize com maionese.
+
+Receita: Salada grega
+Ingredientes: tomate, pepino, cebola roxa, azeitona preta, queijo feta, azeite.
+Modo de preparo: Corte os vegetais em cubos, adicione azeitonas e queijo feta, regue com azeite.
+
+Receita: Salada de grão-de-bico
+Ingredientes: grão-de-bico cozido, cebola, tomate, salsinha, azeite, limão, sal.
+Modo de preparo: Misture o grão-de-bico cozido com os vegetais picados, tempere com azeite, limão e sal.
+
+Receita: Salada de rúcula com manga
+Ingredientes: rúcula, manga em cubos, castanhas, azeite, sal.
+Modo de preparo: Misture a rúcula com a manga e castanhas, tempere com azeite e sal.

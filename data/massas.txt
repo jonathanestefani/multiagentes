@@ -1,0 +1,19 @@
+Receita: Espaguete ao alho e óleo
+Ingredientes: macarrão espaguete, alho, azeite, sal, pimenta.
+Modo de preparo: Cozinhe o macarrão, frite o alho no azeite e misture.
+
+Receita: Espaguete à bolonhesa
+Ingredientes: macarrão espaguete, carne moída, molho de tomate, cebola, alho, azeite, sal, pimenta.
+Modo de preparo: Cozinhe o macarrão, refogue a carne com cebola e alho, adicione o molho de tomate e sirva sobre o espaguete.
+
+Receita: Lasanha de carne
+Ingredientes: massa de lasanha, carne moída, molho de tomate, queijo mussarela, presunto, molho branco.
+Modo de preparo: Monte camadas de massa, carne e queijos, finalize com molho branco e leve ao forno.
+
+Receita: Nhoque de batata
+Ingredientes: batata, farinha de trigo, ovo, sal, molho de tomate.
+Modo de preparo: Cozinhe as batatas, amasse, misture com farinha e ovo, modele bolinhas e cozinhe em água fervente, sirva com molho.
+
+Receita: Penne ao molho quatro queijos
+Ingredientes: macarrão penne, creme de leite, queijo parmesão, queijo gorgonzola, queijo mussarela, queijo provolone.
+Modo de preparo: Cozinhe o penne, prepare o molho derretendo os queijos no creme de leite e misture.
